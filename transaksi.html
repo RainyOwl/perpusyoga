@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaksi - Aplikasi Perpustakaan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="Logo Perpustakaan" class="logo">
+        <h1>Aplikasi Perpustakaan</h1>
+        <nav>
+            <ul>
+                <li><a href="beranda.html">Beranda</a></li>
+                <li><a href="transaksi.html">Transaksi</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Form Transaksi Peminjaman</h2>
+        
+        <div class="link-daftar">
+            <a href="daftar-transaksi.html">Lihat Daftar Transaksi</a>
+        </div>
+
+        <form id="formTransaksi">
+            <div class="form-group">
+                <label>Nama Peminjam:</label>
+                <input type="text" id="namaPeminjam" name="namaPeminjam">
+                <span class="error" id="errorNama"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Judul Buku:</label>
+                <input type="text" id="judulBuku" name="judulBuku">
+                <span class="error" id="errorJudul"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Tanggal Pinjam:</label>
+                <input type="date" id="tanggalPinjam" name="tanggalPinjam">
+                <span class="error" id="errorTanggal"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Jenis Transaksi:</label>
+                <select id="jenisTransaksi" name="jenisTransaksi">
+                    <option value="">-- Pilih --</option>
+                    <option value="Peminjaman">Peminjaman</option>
+                    <option value="Pengembalian">Pengembalian</option>
+                </select>
+                <span class="error" id="errorJenis"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Kategori Buku:</label>
+                <select id="kategoriBuku" name="kategoriBuku">
+                    <option value="">-- Pilih --</option>
+                    <option value="Fiksi">Fiksi</option>
+                    <option value="Non-Fiksi">Non-Fiksi</option>
+                    <option value="Pelajaran">Pelajaran</option>
+                    <option value="Novel">Novel</option>
+                </select>
+                <span class="error" id="errorKategori"></span>
+            </div>
+
+            <button type="submit">Simpan Transaksi</button>
+        </form>
+
+        <div id="pesanSukses" class="sukses"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Aplikasi Perpustakaan - Admin Panel</p>
+    </footer>
+
+    <script src="validasi.js"></script>
+</body>
+</html>
